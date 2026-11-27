@@ -1,0 +1,100 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "unibrain",
+  "homepage": "https://unibrain.org",
+  "items": [
+    {
+      "name": "unibrain-tokens",
+      "type": "registry:style",
+      "title": "UniBrain tokens",
+      "description": "Theme tokens, fonts and per-tool accents.",
+      "files": [
+        {
+          "path": "src/styles/unibrain.css",
+          "type": "registry:file",
+          "target": "src/styles/unibrain.css"
+        }
+      ]
+    },
+    {
+      "name": "unibrain-shell",
+      "type": "registry:component",
+      "title": "Banner, nav and page header",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "switch",
+        "dropdown-menu"
+      ],
+      "files": [
+        {
+          "path": "src/components/unibrain/banner.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/app-nav.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/page-header.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/lib/tools.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "src/components/unibrain/starburst.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "unibrain-data",
+      "type": "registry:component",
+      "title": "Stat tile, data table, detail sheet, badges",
+      "dependencies": [
+        "@number-flow/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "card",
+        "badge",
+        "button",
+        "table",
+        "sheet"
+      ],
+      "files": [
+        {
+          "path": "src/components/unibrain/stat-tile.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/data-table.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/detail-sheet.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/status-badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/tag.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/empty-state.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/unibrain/index.ts",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}
